@@ -7,3 +7,5 @@ Welcome to the rubberDuck wiki!
 > https://github.com/feanar729/rubberDuck/wiki/%EC%8B%A4%ED%96%89%EC%BB%A8%ED%85%8D%EC%8A%A4%ED%8A%B8(Execution-Context)
 - prototype 이란 무엇인가?
 > 
+- Arrow function과 function의 차이
+> https://github.com/feanar729/rubberDuck/wiki/Arrow-Function-%EA%B3%BC-Function-%EC%9D%98-%EC%B0%A8%EC%9D%B4
